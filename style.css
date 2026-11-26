@@ -1,0 +1,84 @@
+header{
+    background-color: rgb(228, 80, 215);
+    height: 20px;
+    padding: 20px 0;
+    
+}
+nav li{
+    display:inline;
+    margin: 0 0 0 10px;
+}
+nav a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: rgba(179, 14, 137, 0.829);
+    font-size: 20px;
+    font-weight: bold;  
+}
+footer{
+    text-align: center;
+    background-color:rgb(240, 77, 232);
+    padding: 40px 0;
+}
+footer img{
+    width: 50px;
+    margin-top: 20px;
+}
+footer p{
+    color: white;
+}
+main{
+    width: 940px;
+    margin:0 auto;
+}
+form{
+    margin: 40px 0;
+}
+form label{
+    display: block;
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+form input{
+    display: block;
+    margin: 0 0 20px;
+    padding: 10px 25px;
+    width: 50%;
+}
+form label, form p{
+    display: block;
+    font-size: 20px;
+    margin: 0 0 10px;
+    
+}
+.enviar{
+    width: 40%;
+    padding: 15xp;
+    background-color: rgb(235, 124, 225);
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 1s all;
+}
+.enviar:hover{
+    background-color: rgb(241, 103, 200);
+    transform: scale(1.2);
+    animation: repetir 2s linear infinite;
+    
+}
+@keyframes repetir{
+    0%{
+       transform: scale(1.0);
+    }
+    50%{
+        transform: scale(1.2);
+        background-color: rgb(236, 104, 236);
+    }
+    100%{
+         transform: scale(1.5);
+         background-color: #5c0b5f;
+    }
+}
